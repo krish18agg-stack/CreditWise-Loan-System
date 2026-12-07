@@ -178,12 +178,12 @@ Make sure the dataset is available at the expected path before running the noteb
 - [x] Importing Required Libraries
 - [x] Dataset Loading
 - [x] Exploratory Data Analysis (EDA)
-- [ ] Data Preprocessing
-- [ ] Feature Engineering
-- [ ] Model Training
-- [ ] Model Evaluation
-- [ ] Model Comparison
-- [ ] Final Model Selection
+- [x] Data Preprocessing
+- [x] Feature Engineering
+- [x] Model Training
+- [x] Model Evaluation
+- [x] Model Comparison
+- [x] Final Model Selection
 
 ## ⚖️ Important Considerations
 
