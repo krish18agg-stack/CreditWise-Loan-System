@@ -146,7 +146,7 @@ CreditWise-Loan-System/
 ### 1. Clone the Repository
 
 ```bash
-git clone (https://github.com/krish18agg-stack/CreditWise-Loan-System.git)
+git clone https://github.com/krish18agg-stack/CreditWise-Loan-System.git
 ```
 
 ### 2. Navigate to the Project Directory
